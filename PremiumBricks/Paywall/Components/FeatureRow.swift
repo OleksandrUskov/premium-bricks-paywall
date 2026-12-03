@@ -8,7 +8,8 @@ struct FeatureRow: View {
 
     var body: some View {
         HStack(alignment: .top, spacing: 12) {
-            Image(feature.icon)
+            // Decorative: a plain Image(name) would make VoiceOver read the asset name before the text.
+            Image(decorative: feature.icon)
                 .resizable()
                 .frame(width: iconSize, height: iconSize)
             VStack(alignment: .leading, spacing: 0) {
