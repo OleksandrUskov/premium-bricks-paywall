@@ -1,0 +1,549 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		41C295CAAB7033AAC20D6427 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B62BE06134B932F0BBB76C40 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8954707BB5BF86E2F158582E;
+			remoteInfo = PremiumBricks;
+		};
+		4B1046EEF0052A04A3086BE6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B62BE06134B932F0BBB76C40 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8954707BB5BF86E2F158582E;
+			remoteInfo = PremiumBricks;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D3C83A0A9371B452EF5BEB4E /* PremiumBricks.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PremiumBricks.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E1BF7C417FBAC331843CB395 /* PremiumBricksTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PremiumBricksTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E57017AA3FACEB0FFDF13F00 /* PremiumBricksUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PremiumBricksUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		60B13214FA5D2F2CF4843CED /* PremiumBricksTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = PremiumBricksTests;
+			sourceTree = "<group>";
+		};
+		6C680BF4ED4AA4055B47E084 /* PremiumBricksUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = PremiumBricksUITests;
+			sourceTree = "<group>";
+		};
+		C79EE851C65BC42D01F86DD6 /* PremiumBricks */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = PremiumBricks;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXGroup section */
+		87AEF2A1A0DE30CDA3085796 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D3C83A0A9371B452EF5BEB4E /* PremiumBricks.app */,
+				E1BF7C417FBAC331843CB395 /* PremiumBricksTests.xctest */,
+				E57017AA3FACEB0FFDF13F00 /* PremiumBricksUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AD357F86F5D289B59A27B0CC = {
+			isa = PBXGroup;
+			children = (
+				C79EE851C65BC42D01F86DD6 /* PremiumBricks */,
+				60B13214FA5D2F2CF4843CED /* PremiumBricksTests */,
+				6C680BF4ED4AA4055B47E084 /* PremiumBricksUITests */,
+				87AEF2A1A0DE30CDA3085796 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4D2BEAA19548265643387C19 /* PremiumBricksTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 261817B69EDEC46BAD01D72B /* Build configuration list for PBXNativeTarget "PremiumBricksTests" */;
+			buildPhases = (
+				C8C6F76959C11A46CD71A63A /* Sources */,
+				0713FA79F016524EDF4B2D2E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				42D62A967DB7AEB3DAEF1857 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				60B13214FA5D2F2CF4843CED /* PremiumBricksTests */,
+			);
+			name = PremiumBricksTests;
+			packageProductDependencies = (
+			);
+			productName = PremiumBricksTests;
+			productReference = E1BF7C417FBAC331843CB395 /* PremiumBricksTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8954707BB5BF86E2F158582E /* PremiumBricks */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 72C0ED605942BD2AEE89958C /* Build configuration list for PBXNativeTarget "PremiumBricks" */;
+			buildPhases = (
+				658584AB7DF8F81759DF26F8 /* Sources */,
+				898ADB0FE49284B76BEF9E4E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C79EE851C65BC42D01F86DD6 /* PremiumBricks */,
+			);
+			name = PremiumBricks;
+			packageProductDependencies = (
+			);
+			productName = PremiumBricks;
+			productReference = D3C83A0A9371B452EF5BEB4E /* PremiumBricks.app */;
+			productType = "com.apple.product-type.application";
+		};
+		91D8DC41C7920C3E708929E0 /* PremiumBricksUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9D39577A42FE2BBB7EC52359 /* Build configuration list for PBXNativeTarget "PremiumBricksUITests" */;
+			buildPhases = (
+				D7A84579A7F43A888A90D90A /* Sources */,
+				DEADD8A719C3D91894502BCA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8A56DFEB2A61A47756F95F18 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6C680BF4ED4AA4055B47E084 /* PremiumBricksUITests */,
+			);
+			name = PremiumBricksUITests;
+			packageProductDependencies = (
+			);
+			productName = PremiumBricksUITests;
+			productReference = E57017AA3FACEB0FFDF13F00 /* PremiumBricksUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B62BE06134B932F0BBB76C40 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					4D2BEAA19548265643387C19 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					8954707BB5BF86E2F158582E = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					91D8DC41C7920C3E708929E0 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+						TestTargetID = 8954707BB5BF86E2F158582E;
+					};
+				};
+			};
+			buildConfigurationList = 86A87FDA8716506E7361D96D /* Build configuration list for PBXProject "PremiumBricks" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = AD357F86F5D289B59A27B0CC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 87AEF2A1A0DE30CDA3085796 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8954707BB5BF86E2F158582E /* PremiumBricks */,
+				4D2BEAA19548265643387C19 /* PremiumBricksTests */,
+				91D8DC41C7920C3E708929E0 /* PremiumBricksUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0713FA79F016524EDF4B2D2E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		898ADB0FE49284B76BEF9E4E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DEADD8A719C3D91894502BCA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		658584AB7DF8F81759DF26F8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C8C6F76959C11A46CD71A63A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D7A84579A7F43A888A90D90A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		42D62A967DB7AEB3DAEF1857 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8954707BB5BF86E2F158582E /* PremiumBricks */;
+			targetProxy = 41C295CAAB7033AAC20D6427 /* PBXContainerItemProxy */;
+		};
+		8A56DFEB2A61A47756F95F18 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8954707BB5BF86E2F158582E /* PremiumBricks */;
+			targetProxy = 4B1046EEF0052A04A3086BE6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		06223B5A595FB1EAE00D7937 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		0745577677C6EB20ECA97A5E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		13C64D7D7D27CFA576F3FA41 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Premium Bricks";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.oleksandruskov.PremiumBricks;
+				PRODUCT_NAME = PremiumBricks;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		2D41EBEE2B912D607240C0C8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.oleksandruskov.PremiumBricksUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PremiumBricks;
+			};
+			name = Debug;
+		};
+		6BC6CAAF27AE77DF1F3929EB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.oleksandruskov.PremiumBricksTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PremiumBricks.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PremiumBricks";
+			};
+			name = Release;
+		};
+		86AB3CE3BA8022904B2D2872 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Premium Bricks";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.oleksandruskov.PremiumBricks;
+				PRODUCT_NAME = PremiumBricks;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D2AFB46809FD54740BD48967 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.oleksandruskov.PremiumBricksTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PremiumBricks.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PremiumBricks";
+			};
+			name = Debug;
+		};
+		E31DD4037316BCA17913A55B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.oleksandruskov.PremiumBricksUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PremiumBricks;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		261817B69EDEC46BAD01D72B /* Build configuration list for PBXNativeTarget "PremiumBricksTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D2AFB46809FD54740BD48967 /* Debug */,
+				6BC6CAAF27AE77DF1F3929EB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		72C0ED605942BD2AEE89958C /* Build configuration list for PBXNativeTarget "PremiumBricks" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				86AB3CE3BA8022904B2D2872 /* Debug */,
+				13C64D7D7D27CFA576F3FA41 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		86A87FDA8716506E7361D96D /* Build configuration list for PBXProject "PremiumBricks" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				06223B5A595FB1EAE00D7937 /* Debug */,
+				0745577677C6EB20ECA97A5E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9D39577A42FE2BBB7EC52359 /* Build configuration list for PBXNativeTarget "PremiumBricksUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2D41EBEE2B912D607240C0C8 /* Debug */,
+				E31DD4037316BCA17913A55B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B62BE06134B932F0BBB76C40 /* Project object */;
+}
