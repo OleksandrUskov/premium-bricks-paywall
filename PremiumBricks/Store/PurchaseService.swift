@@ -1,7 +1,7 @@
 import Foundation
 
 /// What the paywall needs from a store. The app ships `MockPurchaseService`; a StoreKit 2 version
-/// would conform to the same protocol, and nothing on the screen would change.
+/// would implement the same two calls with `Product.purchase()` and `AppStore.sync()`.
 @MainActor
 protocol PurchaseService: AnyObject {
     func purchase(_ plan: Plan) async throws -> PurchaseResult

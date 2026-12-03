@@ -1,6 +1,7 @@
 import XCTest
 
-/// Walks the running app through every state the README lists and keeps a screenshot of each one.
+/// Walks the running app through the states the README lists, all but the two Safari pages, and keeps
+/// screenshots of the main ones.
 final class PaywallStatesUITests: XCTestCase {
     @MainActor
     func testEveryStateIsReachableInTheRunningApp() {
