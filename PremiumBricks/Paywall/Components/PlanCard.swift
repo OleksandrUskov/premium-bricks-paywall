@@ -7,6 +7,7 @@ struct PlanCard: View {
     let action: () -> Void
 
     @Environment(\.isEnabled) private var isEnabled
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @ScaledMetric(relativeTo: .headline) private var selectorSize: CGFloat = 24
     @ScaledMetric(relativeTo: .caption2) private var badgeFontSize: CGFloat = 10
     @ScaledMetric(relativeTo: .caption2) private var badgeLineHeight: CGFloat = 14
@@ -25,11 +26,16 @@ struct PlanCard: View {
                         VStack(alignment: .leading, spacing: 4) { titleRow }
                     }
                     details
+                    // At accessibility text sizes the price moves under the details: next to them it
+                    // would leave the title too little room and push the card off the screen.
+                    if dynamicTypeSize.isAccessibilitySize {
+                        price
+                    }
                 }
                 Spacer(minLength: 8)
-                Text(plan.price)
-                    .font(.headline)
-                    .lineHeight(22, for: .headline)
+                if !dynamicTypeSize.isAccessibilitySize {
+                    price
+                }
             }
             .foregroundStyle(Palette.primaryText)
             .padding(12)
@@ -45,6 +51,12 @@ struct PlanCard: View {
         .accessibilityLabel(accessibilityText)
         .accessibilityAddTraits(isSelected ? .isSelected : [])
         .accessibilityIdentifier("plan.\(plan.period.rawValue)")
+    }
+
+    private var price: some View {
+        Text(plan.price)
+            .font(.headline)
+            .lineHeight(22, for: .headline)
     }
 
     @ViewBuilder

@@ -160,7 +160,11 @@ struct PaywallView: View {
     }
 
     private var links: some View {
-        HStack(spacing: 8) {
+        // At accessibility text sizes the three links no longer fit side by side, so they stack.
+        let layout = dynamicTypeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(spacing: 0))
+            : AnyLayout(HStackLayout(spacing: 8))
+        return layout {
             FooterLink("Restore Purchases", isWorking: viewModel.state == .restoring) {
                 Task { await viewModel.restore() }
             }
